@@ -1,0 +1,17 @@
+# cadsmith
+out/
+parts/
+*.stl
+*.step
+*.3mf
+
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.venv/
+venv/
