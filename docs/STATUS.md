@@ -11,8 +11,8 @@
 
 ## Done
 
-- T1: cadsmith @ `1a2d430` imported; its README is `README.cadsmith.md` (name clash). See
-  `docs/decisions/0001-copy-cadsmith.md`.
+- T1: cadsmith @ `1a2d430` imported, then moved into `cadsmith/` at the owner's request
+  (unchanged, byte-identical). See `docs/decisions/0001-copy-cadsmith.md`.
 - T4 mostly done already: `origin` = `github.com/Balabin1/texting-to-cad` (private). Still
   needs a push, with the owner's approval.
 - Planning session (2026-10-05 → 2026-10-09): vision, CLAUDE.md, milestone files, reviewer
@@ -20,11 +20,12 @@
 
 ## Open questions
 
-- Stray untracked `docs/mise.toml` (`uv = "latest"`): keep, move or delete? Not committed.
+- None.
 
 ## Proposed (ideas for later; not to be done without approval)
 
-- None yet.
+- `M02.md` acceptance check `grep -ri cadquery src/ tests/` should become
+  `grep -ri cadquery cadsmith/src/ cadsmith/tests/` after the move into `cadsmith/`.
 
 ## Log
 
