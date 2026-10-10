@@ -5,19 +5,22 @@
 ## Now
 
 - **Milestone:** M00 Taste (`docs/milestones/M00.md`)
-- **Branch:** `m00-taste` (not yet created)
-- **Current task:** T1, Copy cadsmith into the repo (AGENT)
-- **Next:** T2 (environment). The owner must first install `uv` (not installed yet; e.g.
-  `mise use -g uv`) and `gitleaks` (`sudo pacman -S gitleaks`).
+- **Branch:** `m00-taste` (default branch is `master`, not `main`; owner's choice)
+- **Current task:** T2, Python environment (AGENT). `uv` and `gitleaks` are installed.
+- **Next:** T3 (secret hygiene).
 
 ## Done
 
+- T1: cadsmith @ `1a2d430` imported; its README is `README.cadsmith.md` (name clash). See
+  `docs/decisions/0001-copy-cadsmith.md`.
+- T4 mostly done already: `origin` = `github.com/Balabin1/texting-to-cad` (private). Still
+  needs a push, with the owner's approval.
 - Planning session (2026-10-05 → 2026-10-09): vision, CLAUDE.md, milestone files, reviewer
   agent, slash commands, settings.
 
 ## Open questions
 
-- None yet.
+- Stray untracked `docs/mise.toml` (`uv = "latest"`): keep, move or delete? Not committed.
 
 ## Proposed (ideas for later; not to be done without approval)
 
