@@ -6,8 +6,8 @@
 
 - **Milestone:** M00 Taste (`docs/milestones/M00.md`)
 - **Branch:** `m00-taste` (default branch is `master`, not `main`; owner's choice)
-- **Current task:** T2, Python environment (AGENT). `uv` and `gitleaks` are installed.
-- **Next:** T3 (secret hygiene).
+- **Current task:** T3, Secret hygiene (AGENT + owner).
+- **Next:** T4 (push, with approval), then T5 (agent writes plate tests first).
 
 ## Done
 
@@ -15,12 +15,19 @@
   (unchanged, byte-identical). See `docs/decisions/0001-copy-cadsmith.md`.
 - T4 mostly done already: `origin` = `github.com/Balabin1/texting-to-cad` (private). Still
   needs a push, with the owner's approval.
+- T2: root `pyproject.toml` (Python 3.12, uv-managed), build123d 0.13.0, ocp-vscode 4.1.0,
+  dev: pytest, ruff. pytest and ruff skip `cadsmith/` (it has its own project and deps).
+  cadquery is **not** in the root env.
 - Planning session (2026-10-05 → 2026-10-09): vision, CLAUDE.md, milestone files, reviewer
   agent, slash commands, settings.
 
 ## Open questions
 
-- None.
+- For M01: a dry-run resolve of cadquery 2.7.0 + build123d 0.13.0 "succeeds", but pulls two
+  kernels, `cadquery-ocp` 7.8.1 and `cadquery-ocp-novtk` 8.0.1, which both provide the `OCP`
+  module. One would likely overwrite the other. Not tested at runtime. Owner decides in M01.
+- `uv` is set via `../mise.toml` (outside the repo), so it only works under
+  `~/Projects/text_to_CAD/`. Fine for now; `mise use -g uv` would make it global.
 
 ## Proposed (ideas for later; not to be done without approval)
 

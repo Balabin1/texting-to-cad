@@ -1,0 +1,25 @@
+[project]
+name = "texting-and-cad"
+version = "0.1.0"
+description = "A learning project: an AI text-to-CAD harness built on build123d."
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "build123d>=0.13.0",
+    "ocp-vscode>=4.1.0",
+]
+
+[tool.pytest.ini_options]
+# Root tests only; cadsmith/ has its own tests and its own (CadQuery) environment.
+testpaths = ["tests"]
+pythonpath = ["."]
+norecursedirs = [".*", "cadsmith"]
+
+[tool.ruff]
+extend-exclude = ["cadsmith"]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.1.1",
+    "ruff>=0.17.0",
+]
