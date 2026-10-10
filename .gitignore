@@ -1,0 +1,7 @@
+# secrets: ignore every .env variant except the committed template
+.env*
+!.env.example
+
+/out/
+__pycache__/
+/.venv/

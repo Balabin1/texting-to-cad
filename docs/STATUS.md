@@ -6,8 +6,8 @@
 
 - **Milestone:** M00 Taste (`docs/milestones/M00.md`)
 - **Branch:** `m00-taste` (default branch is `master`, not `main`; owner's choice)
-- **Current task:** T3, Secret hygiene (AGENT + owner).
-- **Next:** T4 (push, with approval), then T5 (agent writes plate tests first).
+- **Current task:** T4, push to the existing private repo (needs owner approval).
+- **Next:** T5 (agent writes plate tests first, then owner implements).
 
 ## Done
 
@@ -18,6 +18,9 @@
 - T2: root `pyproject.toml` (Python 3.12, uv-managed), build123d 0.13.0, ocp-vscode 4.1.0,
   dev: pytest, ruff. pytest and ruff skip `cadsmith/` (it has its own project and deps).
   cadquery is **not** in the root env.
+- T3: owner wrote `.gitignore` and the gitleaks hook; agent fixed the hook's missing exec bit,
+  un-ignored `.env.example`, unanchored `__pycache__/`, added `--redact`. Hook verified to
+  block a fake Anthropic key.
 - Planning session (2026-10-05 → 2026-10-09): vision, CLAUDE.md, milestone files, reviewer
   agent, slash commands, settings.
 
