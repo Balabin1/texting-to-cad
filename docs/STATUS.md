@@ -6,15 +6,15 @@
 
 - **Milestone:** M00 Taste (`docs/milestones/M00.md`)
 - **Branch:** `m00-taste` (default branch is `master`, not `main`; owner's choice)
-- **Current task:** T4, push to the existing private repo (needs owner approval).
-- **Next:** T5 (agent writes plate tests first, then owner implements).
+- **Current task:** T5, first part by hand (YOU). Agent writes `tests/m00/test_plate.py` first.
+- **Next:** T6 (viewer + STEP into SolidWorks/Onshape).
 
 ## Done
 
 - T1: cadsmith @ `1a2d430` imported, then moved into `cadsmith/` at the owner's request
   (unchanged, byte-identical). See `docs/decisions/0001-copy-cadsmith.md`.
-- T4 mostly done already: `origin` = `github.com/Balabin1/texting-to-cad` (private). Still
-  needs a push, with the owner's approval.
+- T4: pushed `master` and `m00-taste` to the existing private repo
+  `github.com/Balabin1/texting-to-cad` (owner's choice over creating `texting-and-cad`).
 - T2: root `pyproject.toml` (Python 3.12, uv-managed), build123d 0.13.0, ocp-vscode 4.1.0,
   dev: pytest, ruff. pytest and ruff skip `cadsmith/` (it has its own project and deps).
   cadquery is **not** in the root env.
